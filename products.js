@@ -397,7 +397,7 @@ const products = [
     },
 
   {
-        id: 10,
+        id: 20,
 
         // [EDIT HERE] Write your product name
         name: "Mobile Phone",
