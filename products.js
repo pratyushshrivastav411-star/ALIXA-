@@ -394,6 +394,38 @@ const products = [
 
         // [EDIT HERE] Optional custom badge (or leave "")
         badge: ""
+    },
+
+  {
+        id: 10,
+
+        // [EDIT HERE] Write your product name
+        name: "Mobile Phone",
+
+        // [EDIT HERE] Write your product description
+        description: "New Phone",
+
+        // [EDIT HERE] Enter product price (number only)
+        price: 24999,
+
+        // [EDIT HERE] Enter category
+        category: "Phone",
+
+        // [EDIT HERE] Add image path
+        image: "images/mobile-image.png",
+
+        // [EDIT HERE] Choose product status:
+        // "available" / "out-of-stock" / "coming-soon"
+        status: "coming-soon",
+
+        // [EDIT HERE] Set true to feature this product, or false
+        featured: true,
+
+        // [EDIT HERE] Set true to highlight as New Arrival, or false
+        newArrival: false,
+
+        // [EDIT HERE] Optional custom badge (or leave "")
+        badge: ""
     }
 
 ];
