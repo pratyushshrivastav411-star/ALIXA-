@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#ECE8E0"/>
+    </radialGradient>
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(24,24,27,0.22)"/>
+      <stop offset="65%" stop-color="rgba(24,24,27,0.08)"/>
+      <stop offset="100%" stop-color="rgba(24,24,27,0)"/>
+    </radialGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7B4F"/>
+      <stop offset="30%" stop-color="#D6B985"/>
+      <stop offset="55%" stop-color="#EAD4A6"/>
+      <stop offset="85%" stop-color="#B08D57"/>
+      <stop offset="100%" stop-color="#8A6C42"/>
+    </linearGradient>
+    <linearGradient id="mugBodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A84A32"/>
+      <stop offset="28%" stop-color="#C85D41"/>
+      <stop offset="52%" stop-color="#D46B4F"/>
+      <stop offset="85%" stop-color="#9E422B"/>
+      <stop offset="100%" stop-color="#7F3320"/>
+    </linearGradient>
+    <linearGradient id="mugRimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DF7C61"/>
+      <stop offset="100%" stop-color="#8D3B26"/>
+    </linearGradient>
+    <linearGradient id="coffeeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B2314"/>
+      <stop offset="100%" stop-color="#1E1008"/>
+    </linearGradient>
+    <linearGradient id="handleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C85D41"/>
+      <stop offset="100%" stop-color="#843521"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Pedestal Background -->
+  <rect width="800" height="600" fill="url(#studioBg)"/>
+
+  <!-- Soft Contact Shadow -->
+  <ellipse cx="400" cy="468" rx="165" ry="30" fill="url(#shadowGrad)"/>
+
+  <!-- Slim Brushed Brass Charging Coaster -->
+  <path d="M270 436 L270 452 A130 22 0 0 0 530 452 L530 436 Z" fill="url(#brassGrad)"/>
+  <ellipse cx="400" cy="436" rx="130" ry="22" fill="#DFC592" stroke="#B6935C" stroke-width="1.5"/>
+  <ellipse cx="400" cy="436" rx="105" ry="15" fill="#C9AA73" opacity="0.5"/>
+
+  <!-- Mug Handle -->
+  <path d="M490 225 C558 225, 562 355, 488 358" fill="none" stroke="url(#handleGrad)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M492 225 C548 225, 552 352, 490 355" fill="none" stroke="#E07B60" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- Mug Base Shadow on Coaster -->
+  <ellipse cx="395" cy="434" rx="102" ry="15" fill="rgba(24,24,27,0.22)"/>
+
+  <!-- Matte Terracotta Ceramic Mug Body -->
+  <path d="M292 175 L298 412 A97 18 0 0 0 492 412 L498 175 Z" fill="url(#mugBodyGrad)"/>
+
+  <!-- Subtle Vertical Highlight -->
+  <path d="M335 190 L338 418" stroke="rgba(255,255,255,0.16)" stroke-width="26" stroke-linecap="round"/>
+
+  <!-- Subtle LED Temperature Dot near Base -->
+  <circle cx="395" cy="396" r="4" fill="#FDE68A"/>
+  <circle cx="395" cy="396" r="8" fill="#FDE68A" opacity="0.28"/>
+
+  <!-- Mug Rim & Interior -->
+  <ellipse cx="395" cy="175" rx="103" ry="20" fill="url(#mugRimGrad)"/>
+  <ellipse cx="395" cy="177" rx="92" ry="15" fill="#702D1C"/>
+  <ellipse cx="395" cy="181" rx="88" ry="12" fill="url(#coffeeGrad)"/>
+  <path d="M332 181 Q395 190 458 181" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+</svg>
