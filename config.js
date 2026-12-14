@@ -70,20 +70,20 @@ const SITE_CONFIG = {
     // ==========================================
 
     // [EDIT HERE] Primary display phone number
-    phone: "+91 79039 15658",
+    phone: "+91 95762 22982",
 
     // [EDIT HERE] Secondary display phone number (or leave "" to hide)
     secondaryPhone: "+91 62067 88082",
 
     // [EDIT HERE] WhatsApp number (DIGITS ONLY with country code, no + or spaces)
     // Alternate number: "916206788082"
-    whatsappNumber: "917903915658",
+    whatsappNumber: "919576222982",
 
     // [EDIT HERE] Your business contact email
     email: "pratyushshrivastav411@gmail.com",
 
     // [EDIT HERE] Your physical store or office address
-    address: "ALIXA Mobile Accessories Hub, India",
+    address: "ALIXA Mobile Accessories Hub,Karol Bagh, New Delhi, India",
 
     // [EDIT HERE] Business opening hours
     businessHours: "Mon – Sat: 10:00 AM – 8:00 PM",
