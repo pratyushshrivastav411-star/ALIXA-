@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alixa.dpdns.org/sitemap.xml

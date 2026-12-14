@@ -1,0 +1,18 @@
+# Clean extensionless URLs on Apache servers
+RewriteEngine On
+
+# Redirect /index.html to /
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*)index\.html$ /$1 [R=301,L]
+
+# Redirect .html URLs to extensionless URLs
+RewriteCond %{THE_REQUEST} \s/+([^.]+)\.html[\s?] [NC]
+RewriteRule ^([^.]+)\.html$ /$1 [R=301,L]
+
+# Internally serve matching .html files for extensionless URLs
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]
+
+# Custom 404 error page
+ErrorDocument 404 /404.html

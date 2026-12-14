@@ -28,6 +28,9 @@ const SITE_CONFIG = {
     // [EDIT HERE] Your business / store name
     businessName: "ALIXA",
 
+    // [EDIT HERE] Your website domain URL (used for SEO & structured data)
+    siteUrl: "https://alixa.dpdns.org",
+
     // [EDIT HERE] A short, catchy tagline shown in the header/footer
     tagline: "Power. Connect. Perform. — Premium Mobile Accessories",
 
@@ -57,6 +60,9 @@ const SITE_CONFIG = {
 
     // [EDIT HERE] Currency symbol shown before every price (e.g. "₹", "$", "€", "£")
     currencySymbol: "₹",
+
+    // [EDIT HERE] 3-letter currency code for search engines (e.g. "INR", "USD", "EUR")
+    currencyCode: "INR",
 
 
     // ==========================================
