@@ -70,7 +70,7 @@ const SITE_CONFIG = {
     // ==========================================
 
     // [EDIT HERE] Primary display phone number
-    phone: "+91 95762 22982",
+    phone: "+91 00000 22982",
 
     // [EDIT HERE] Secondary display phone number (or leave "" to hide)
     secondaryPhone: "+91 62067 88082",
